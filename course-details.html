@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Eğitim Detayı | Fluentia English Academy</title>
+	<meta name="description" content="Eğitim programının özellikleri, açıklaması, ücreti, görselleri ve ön kayıt formu.">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+	<link rel="stylesheet" href="assets/fonts/themify-icons.css">
+	<link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+	<link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">
+	<link rel="stylesheet" href="assets/css/jquery-simple-mobilemenu.css">
+	<link rel="stylesheet" href="assets/css/magnific-popup.css">
+	<link rel="stylesheet" href="assets/css/animate.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body data-page="course-detail">
+	<a class="skip-link" href="#main">İçeriğe geç</a>
+	<div class="preloaders"><span class="loader"></span></div>
+	<div id="site-header"></div>
+
+	<main id="main">
+		<section class="section-top">
+			<div class="container"><div class="col-lg-10 offset-lg-1 text-center">
+				<div class="section-top-title wow fadeInRight" data-wow-duration="1s">
+					<h1 id="pageTitle">Eğitim Detayı</h1>
+					<ul><li><a href="index.html">Ana Sayfa</a></li><li> / <a href="courses.html">Eğitimlerimiz</a></li><li> / <span id="crumbCat"></span></li><li> / <span id="crumbTitle"></span></li></ul>
+				</div>
+			</div></div>
+		</section>
+
+		<section class="our_event section-padding">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-8 col-12">
+						<div class="single_event_single">
+							<div id="courseGallery" aria-label="Eğitim görselleri"></div>
+							<div class="mt-4" id="courseHead"></div>
+						</div>
+						<div class="course-details-content">
+							<ul class="nav nav-tabs" role="tablist">
+								<li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#overview" type="button" role="tab" aria-controls="overview" aria-selected="true">Genel Bakış</button></li>
+								<li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#curriculum" type="button" role="tab" aria-controls="curriculum" aria-selected="false">Müfredat</button></li>
+								<li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#instructor" type="button" role="tab" aria-controls="instructor" aria-selected="false">Eğitmen</button></li>
+							</ul>
+							<div class="tab-content">
+								<div class="tab-pane fade show active" id="overview" role="tabpanel"><div class="overview" id="tabOverview"></div></div>
+								<div class="tab-pane fade" id="curriculum" role="tabpanel"><div class="overview" id="tabCurriculum"></div></div>
+								<div class="tab-pane fade" id="instructor" role="tabpanel"><div class="overview" id="tabInstructor"></div></div>
+							</div>
+						</div>
+					</div>
+
+					<aside class="col-lg-4 col-12 mt-5 mt-lg-0">
+						<div class="course_features">
+							<h3>Eğitim Özellikleri</h3>
+							<ul id="courseFeatures"></ul>
+						</div>
+						<div class="event_info_price"><h4 id="coursePrice"></h4></div>
+
+						<div class="enroll-box" id="enroll">
+							<h3><i class="ti-pencil-alt"></i> Ön Kayıt Formu</h3>
+							<form id="enrollForm" novalidate>
+								<label class="visually-hidden" for="enrollCourse">Eğitim</label>
+								<input class="form-control" id="enrollCourse" name="course" readonly>
+								<label class="visually-hidden" for="eName">Ad Soyad</label>
+								<input class="form-control" id="eName" name="name" placeholder="Ad Soyad *" required autocomplete="name">
+								<div class="invalid-feedback mb-2">Lütfen adınızı yazın.</div>
+								<label class="visually-hidden" for="ePhone">Telefon</label>
+								<input class="form-control" id="ePhone" name="phone" type="tel" placeholder="Telefon *" required pattern="[0-9 +()-]{10,}" autocomplete="tel">
+								<div class="invalid-feedback mb-2">Geçerli bir telefon numarası girin.</div>
+								<label class="visually-hidden" for="eEmail">E-posta</label>
+								<input class="form-control" id="eEmail" name="email" type="email" placeholder="E-posta" autocomplete="email">
+								<label class="visually-hidden" for="eFormat">Katılım şekli</label>
+								<select class="form-select" id="eFormat" name="format"><option>Yüz yüze</option><option>Online</option><option>Hibrit</option></select>
+								<label class="visually-hidden" for="eNote">Not</label>
+								<textarea class="form-control" id="eNote" name="note" rows="2" placeholder="Not (tercih ettiğiniz saatler vb.)"></textarea>
+								<button type="submit" class="btn_one w-100 mt-1">Ön Kayıt Oluştur</button>
+							</form>
+						</div>
+
+						<div class="related_course">
+							<h3>Benzer Eğitimler</h3>
+							<div id="relatedCourses"></div>
+						</div>
+					</aside>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<div id="site-footer"></div>
+
+	<script src="assets/js/jquery-1.12.4.min.js"></script>
+	<script src="assets/bootstrap/js/bootstrap.min.js"></script>
+	<script src="assets/js/modernizr-2.8.3.min.js"></script>
+	<script src="assets/js/jquery-simple-mobilemenu.js"></script>
+	<script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+	<script src="assets/js/jquery.magnific-popup.min.js"></script>
+	<script src="assets/js/jquery.inview.min.js"></script>
+	<script src="assets/js/scrolltopcontrol.js"></script>
+	<script src="assets/js/wow.min.js"></script>
+	<script src="assets/js/data.js"></script>
+	<script src="assets/js/store.js"></script>
+	<script src="assets/js/layout.js"></script>
+	<script src="assets/js/site.js"></script>
+	<script src="assets/js/scripts.js"></script>
+</body>
+</html>

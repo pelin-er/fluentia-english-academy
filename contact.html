@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>İletişim | Fluentia English Academy</title>
+	<meta name="description" content="Fluentia English Academy iletişim bilgileri, Google Haritalar konumu ve şikâyet / öneri formu.">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+	<link rel="stylesheet" href="assets/fonts/themify-icons.css">
+	<link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+	<link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">
+	<link rel="stylesheet" href="assets/css/jquery-simple-mobilemenu.css">
+	<link rel="stylesheet" href="assets/css/magnific-popup.css">
+	<link rel="stylesheet" href="assets/css/animate.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body data-page="contact">
+	<a class="skip-link" href="#main">İçeriğe geç</a>
+	<div class="preloaders"><span class="loader"></span></div>
+	<div id="site-header"></div>
+
+	<main id="main">
+		<section class="section-top">
+			<div class="container"><div class="col-lg-10 offset-lg-1 text-center">
+				<div class="section-top-title wow fadeInRight" data-wow-duration="1s">
+					<h1>İletişim</h1>
+					<ul><li><a href="index.html">Ana Sayfa</a></li><li> / İletişim</li></ul>
+				</div>
+			</div></div>
+		</section>
+
+		<section class="contact_area section-padding">
+			<div class="container">
+				<div class="row g-4">
+					<div class="col-lg-4">
+						<div class="contact-info-card">
+							<h3>Bize ulaşın</h3>
+							<div class="ci"><span class="ti-location-pin"></span><div><b>Adres</b><address class="mb-0" id="contactAddress"></address></div></div>
+							<div class="ci"><span class="ti-mobile"></span><div><b>Telefon</b><div id="contactPhone"></div></div></div>
+							<div class="ci"><span class="ti-email"></span><div><b>E-posta</b><div id="contactEmail"></div></div></div>
+							<div class="ci"><span class="ti-time"></span><div><b>Çalışma saatleri</b><div id="contactHours"></div></div></div>
+							<a id="mapLink" href="#" target="_blank" rel="noopener" class="btn_one mt-2">Yol Tarifi Al <i class="ti-direction"></i></a>
+						</div>
+					</div>
+					<div class="col-lg-8">
+						<div class="map-card">
+							<iframe id="mapFrame" title="Fluentia English Academy konumu — Google Haritalar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-padding pt-0">
+			<div class="container">
+				<div class="row justify-content-center">
+					<div class="col-lg-9">
+						<div class="feedback-card">
+							<span class="section-eyebrow">Müşteri İlişkileri</span>
+							<h2 class="fw-bold mb-2">Şikâyet ve Öneri Formu</h2>
+							<p>Görüşleriniz bizim için değerli. Formu gönderdiğinizde mesajınız doğrudan müşteri ilişkileri temsilcimize e-posta olarak iletilir ve <b>2 iş günü</b> içinde size dönüş yapılır.</p>
+							<div class="crm-note mb-4"><i class="ti-email" aria-hidden="true"></i><span>Alıcı: Müşteri İlişkileri Temsilcisi — <b id="crmTarget"></b></span></div>
+
+							<form id="feedbackForm" method="post" enctype="text/plain" novalidate>
+								<fieldset class="mb-3">
+									<legend class="form-label fw-semibold fs-6" style="color:#0b1d3a">Mesaj türü *</legend>
+									<div class="type-switch">
+										<label><input type="radio" name="type" value="Şikâyet" required> <span><i class="ti-face-sad"></i> Şikâyet</span></label>
+										<label><input type="radio" name="type" value="Öneri" checked> <span><i class="ti-light-bulb"></i> Öneri</span></label>
+										<label><input type="radio" name="type" value="Bilgi Talebi"> <span><i class="ti-help-alt"></i> Bilgi Talebi</span></label>
+										<label><input type="radio" name="type" value="Teşekkür"> <span><i class="ti-heart"></i> Teşekkür</span></label>
+									</div>
+								</fieldset>
+								<div class="row">
+									<div class="col-md-6 mb-3">
+										<label for="fName">Ad Soyad *</label>
+										<input type="text" class="form-control" id="fName" name="name" required autocomplete="name">
+										<div class="invalid-feedback">Lütfen adınızı ve soyadınızı yazın.</div>
+									</div>
+									<div class="col-md-6 mb-3">
+										<label for="fEmail">E-posta adresiniz *</label>
+										<input type="email" class="form-control" id="fEmail" name="email" required autocomplete="email">
+										<div class="invalid-feedback">Size dönüş yapabilmemiz için geçerli bir e-posta girin.</div>
+									</div>
+									<div class="col-md-6 mb-3">
+										<label for="fPhone">Telefon <span class="text-muted fw-normal">(isteğe bağlı)</span></label>
+										<input type="tel" class="form-control" id="fPhone" name="phone" autocomplete="tel">
+									</div>
+									<div class="col-md-6 mb-3">
+										<label for="fSubject">Başlık *</label>
+										<input type="text" class="form-control" id="fSubject" name="subject" required minlength="5" maxlength="120" placeholder="Örn. B1 akşam grubunun ders saatleri">
+										<div class="invalid-feedback">Başlık en az 5 karakter olmalıdır.</div>
+									</div>
+									<div class="col-12 mb-3">
+										<label for="fMessage">İçerik *</label>
+										<textarea class="form-control" id="fMessage" name="message" rows="6" required minlength="20" maxlength="1000" aria-describedby="msgCount"></textarea>
+										<div class="invalid-feedback">Mesajınız en az 20 karakter olmalıdır.</div>
+										<small class="form-text d-block text-end" id="msgCount">0 / 1000</small>
+									</div>
+									<div class="col-12 mb-3">
+										<div class="form-check">
+											<input class="form-check-input" type="checkbox" id="fKvkk" required>
+											<label class="form-check-label fw-normal" for="fKvkk">Kişisel verilerimin talebime yanıt verilmesi amacıyla işlenmesini kabul ediyorum (KVKK). *</label>
+											<div class="invalid-feedback">Devam etmek için onay vermelisiniz.</div>
+										</div>
+									</div>
+									<div class="col-12"><button type="submit" class="btn_one"><i class="ti-email"></i> Temsilciye Gönder</button></div>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Gönderim onayı -->
+		<div class="modal fade ann-modal" id="sentModal" tabindex="-1" aria-labelledby="sentTitle" aria-hidden="true">
+			<div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content">
+				<div class="modal-header"><div><span class="ann-type ann-type--deal">Gönderildi</span><h3 class="modal-title" id="sentTitle">Mesajınız müşteri ilişkileri temsilcimize iletildi</h3></div>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
+				<div class="modal-body">
+					<p>Aşağıdaki e-posta temsilcimize gönderildi ve kaydınız yönetim panelindeki <b>Gelen Mesajlar</b> kutusuna düştü.</p>
+					<div class="mail-preview">
+						<dl><dt>Kime</dt><dd id="mailTo"></dd><dt>Yanıt adresi</dt><dd id="mailFrom"></dd><dt>Konu</dt><dd id="mailSubject"></dd></dl>
+						<pre id="mailBody"></pre>
+					</div>
+				</div>
+				<div class="modal-footer"><a id="mailtoBtn" class="btn btn-outline-primary" href="#">E-posta uygulamasında aç</a><button type="button" class="btn_one" data-bs-dismiss="modal">Tamam</button></div>
+			</div></div>
+		</div>
+	</main>
+
+	<div id="site-footer"></div>
+
+	<script src="assets/js/jquery-1.12.4.min.js"></script>
+	<script src="assets/bootstrap/js/bootstrap.min.js"></script>
+	<script src="assets/js/modernizr-2.8.3.min.js"></script>
+	<script src="assets/js/jquery-simple-mobilemenu.js"></script>
+	<script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+	<script src="assets/js/jquery.magnific-popup.min.js"></script>
+	<script src="assets/js/jquery.inview.min.js"></script>
+	<script src="assets/js/scrolltopcontrol.js"></script>
+	<script src="assets/js/wow.min.js"></script>
+	<script src="assets/js/data.js"></script>
+	<script src="assets/js/store.js"></script>
+	<script src="assets/js/layout.js"></script>
+	<script src="assets/js/site.js"></script>
+	<script src="assets/js/scripts.js"></script>
+</body>
+</html>

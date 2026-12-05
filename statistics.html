@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Rakamlarla Fluentia | Fluentia English Academy</title>
+	<meta name="description" content="Öğrenci sayıları, seviye dağılımı, yıllara göre kayıtlar, sınav başarı oranları ve memnuniyet istatistikleri.">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+	<link rel="stylesheet" href="assets/fonts/themify-icons.css">
+	<link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+	<link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">
+	<link rel="stylesheet" href="assets/css/jquery-simple-mobilemenu.css">
+	<link rel="stylesheet" href="assets/css/magnific-popup.css">
+	<link rel="stylesheet" href="assets/css/animate.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body data-page="statistics">
+	<a class="skip-link" href="#main">İçeriğe Geç</a>
+	<div class="preloaders"><span class="loader"></span></div>
+	<div id="site-header"></div>
+
+	<main id="main">
+		<section class="stat-hero section-padding">
+			<div class="container">
+				<div class="text-center mb-5">
+					<span class="section-eyebrow" style="color:#ff8a93">2026 – 2027 Eğitim Yılı</span>
+					<h1 class="fw-bold text-white" style="font-size:48px">Rakamlarla Fluentia</h1>
+					<nav aria-label="breadcrumb"><ul class="list-inline mb-0"><li class="list-inline-item"><a href="index.html" class="text-white-50">Ana Sayfa</a></li><li class="list-inline-item text-white-50">/ Rakamlarla Biz</li></ul></nav>
+				</div>
+				<div class="row" id="statCounters"></div>
+			</div>
+		</section>
+
+		<section class="section-padding">
+			<div class="container">
+				<div class="section-title text-center">
+					<span class="section-eyebrow">Öğrenciler</span>
+					<h2>Kimler, hangi seviyede öğreniyor?</h2>
+					<p>Veriler 2026 Güz dönemi aktif öğrenci kayıtlarından alınmıştır. Her grafiğin altında verilerin tablo hâli bulunur.</p>
+				</div>
+				<div class="row">
+					<div class="col-lg-7"><div class="chart-box"><h3>CEFR seviyelerine göre öğrenci dağılımı</h3><p>Genel İngilizce programındaki aktif öğrenciler</p><div class="chart-wrap"><canvas id="chartLevels" role="img" aria-label="Seviyelere göre öğrenci sayısı çubuk grafiği"></canvas></div></div></div>
+					<div class="col-lg-5"><div class="chart-box"><h3>Program türlerine göre dağılım</h3><p>Yıllık toplam kayıt</p><div class="chart-wrap"><canvas id="chartPrograms" role="img" aria-label="Program türlerine göre kayıt halka grafiği"></canvas></div></div></div>
+					<div class="col-lg-8"><div class="chart-box"><h3>Yıllara göre öğrenci kaydı</h3><p>2019 – 2026 arası yıllık yeni kayıt sayısı</p><div class="chart-wrap"><canvas id="chartEnrollment" role="img" aria-label="Yıllara göre kayıt çizgi grafiği"></canvas></div></div></div>
+					<div class="col-lg-4"><div class="chart-box"><h3>Şubelere göre öğrenci</h3><p>Aktif öğrencilerin şube dağılımı</p><div class="chart-wrap"><canvas id="chartBranches" role="img" aria-label="Şubelere göre öğrenci kutupsal alan grafiği"></canvas></div></div></div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-padding" style="background:#f6f8fd">
+			<div class="container">
+				<div class="section-title text-center">
+					<span class="section-eyebrow">Başarı & Memnuniyet</span>
+					<h2>Sonuçlarımızı şeffaf paylaşıyoruz</h2>
+				</div>
+				<div class="row">
+					<div class="col-lg-6"><div class="chart-box"><h3>Sınavlarda hedef puana ulaşma oranı</h3><p>2025 – 2026 dönemi, programı tamamlayan öğrenciler</p><div class="chart-wrap"><canvas id="chartExams" role="img" aria-label="Sınav türlerine göre başarı oranı yatay çubuk grafiği"></canvas></div></div></div>
+					<div class="col-lg-6"><div class="chart-box"><h3>Öğrenci memnuniyet anketi</h3><p>Dönem sonu anonim anket, 5 üzerinden ortalama</p><div class="chart-wrap"><canvas id="chartSatisfaction" role="img" aria-label="Memnuniyet kategorileri radar grafiği"></canvas></div></div></div>
+				</div>
+				<div class="highlight-band d-flex flex-wrap justify-content-between align-items-center gap-3 mt-2">
+					<div><h3 class="mb-1">YDT 2026'da öğrencilerimizin ortalaması 71 net</h3><p class="mb-0">Türkiye ortalamasının yaklaşık iki katı. Bir sonraki başarı hikâyesi sizinki olabilir.</p></div>
+					<a href="course-details.html?id=ydt" class="btn_two" style="border-color:#fff;color:#fff">YDT Programı <i class="ti-arrow-right"></i></a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<div id="site-footer"></div>
+
+	<script src="assets/js/jquery-1.12.4.min.js"></script>
+	<script src="assets/bootstrap/js/bootstrap.min.js"></script>
+	<script src="assets/js/modernizr-2.8.3.min.js"></script>
+	<script src="assets/js/jquery-simple-mobilemenu.js"></script>
+	<script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+	<script src="assets/js/jquery.magnific-popup.min.js"></script>
+	<script src="assets/js/jquery.inview.min.js"></script>
+	<script src="assets/js/scrolltopcontrol.js"></script>
+	<script src="assets/js/wow.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+	<script src="assets/js/data.js"></script>
+	<script src="assets/js/store.js"></script>
+	<script src="assets/js/layout.js"></script>
+	<script src="assets/js/site.js"></script>
+	<script src="assets/js/scripts.js"></script>
+</body>
+</html>
